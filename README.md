@@ -24,7 +24,7 @@ My experience spans enterprise servers, cloud infrastructure, telecom and networ
 ## 💼 Professional Experience
 
 ### Jabil Circuits India
-**Lead Design Engineer | Feb 2026 – Present**
+**Lead Design Engineer | Feb 2026 – Nov 2026**
 
 **OpenBMC Test Automation**
 
